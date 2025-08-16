@@ -1,0 +1,293 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+.top_manu_bar {
+  width: 100vw;
+  height: 70px;
+  background-color: #055723;
+}
+.hamburger-icon {
+  color: #bbb;
+  font-size: 30px;
+  cursor: pointer;
+  float: right;
+  margin-right: 15px;
+  margin-top: 10px;
+  display: none;
+}
+.top_manu_bar ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+
+  float: right;
+  padding-top: 10px;
+  padding-right: 20px;
+  margin-right: 70px;
+}
+
+.top_manu_bar ul li {
+  float: left;
+  border-right: 1px solid #bbb;
+}
+
+.top_manu_bar ul li:last-child {
+  border-right: none;
+}
+
+.top_manu_bar ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+.top_manu_bar ul li a:hover:not(.active) {
+  background-color: #111;
+}
+.manu_Darjee_sub_top img {
+  width: 100vw;
+  height: 300px;
+}
+.topice_how_tea h1 {
+  margin-left: 80px;
+  margin-top: 70px;
+}
+.elementor-widget-container {
+  margin-top: 40px;
+  margin-left: 150px;
+}
+.elementor-widget-container h4 {
+  text-decoration: double;
+}
+.topice_how_tea h1 {
+  color: #055723;
+  text-decoration: double;
+}
+#main_img_p_div {
+  padding-left: 80px;
+  display: flex;
+}
+#main_img_p_div div {
+  margin-top: 50px;
+  margin-left: 30px;
+}
+.The_Darjeeling_h_p {
+  margin-top: 130px;
+  text-align: center;
+}
+.The_tea_gardens_div {
+  width: 85%;
+  height: 500px;
+  margin-left: 200px;
+  display: flex;
+}
+.The_tea_gardens_div h1 {
+  padding-left: 20px;
+  padding-top: 50px;
+}
+.text {
+  padding-top: 40px;
+  padding-left: 40px;
+  width: 70%;
+  height: 300px;
+  word-wrap: break-word;
+}
+.Facts_div {
+  text-align: center;
+  word-wrap: break-word;
+}
+.Facts_div p {
+  padding-top: 14px;
+}
+.Facts_div h1 {
+  padding-bottom: 27px;
+}
+#main_mul_div_img {
+  width: 100%;
+  height: 800px;
+  margin-top: 80px;
+  display: flex;
+}
+.sub_mil_p_div {
+  width: 50%;
+  height: 800px;
+
+  background-color: #1b4015;
+}
+.sub_mil_p_p_div h2 {
+  padding-bottom: 20px;
+  color: aliceblue;
+}
+.sub_mil_p_p_div {
+  padding-top: 180px;
+  padding-left: 140px;
+  width: 50%;
+  height: 110px;
+  word-wrap: break-word;
+  color: aliceblue;
+}
+.sub_mil_img_div {
+  width: 50%;
+  height: 750px;
+  border: #055723 solid;
+}
+#main_mul_second_div_img {
+  width: 100vw;
+  height: 800px;
+
+  display: flex;
+}
+.sub_mil_img_div img {
+  width: 50vw;
+  height: 800px;
+}
+.sub_second_mil_img_div {
+  width: 50%;
+  height: 800px;
+  border: #055723 solid;
+}
+.sub_second_mil_p_div {
+  width: 60%;
+  height: 800px;
+  background-color: #1b4015;
+}
+.sub_second_mil_img_div img {
+  width: 50vw;
+  height: 800px;
+}
+.sub_second_mil_p_p_div h2 {
+  padding-bottom: 20px;
+  color: aliceblue;
+}
+
+.sub_second_mil_p_p_div {
+  padding-top: 180px;
+  padding-left: 160px;
+  width: 50%;
+  height: 110px;
+  word-wrap: break-word;
+  color: aliceblue;
+}
+.top_min_h1_abou {
+  text-align: center;
+  padding-top: 5vh;
+  font-size: 8vh;
+  color: #000;
+  font-family: "Oswald", sans-serif;
+}
+.about_fris_div_buttom {
+  width: 55%;
+  height: 200px;
+  margin-left: 400px;
+  padding: 24px 0px 35px 0px;
+  font-size: 14px;
+  color: #000#979797;
+  font-family: "Open Sans", sans-serif;
+  line-height: 25px;
+  font-weight: 400;
+}
+.top_min_h1_mission {
+  width: 20vw;
+  float: right;
+  margin-right: 18vw;
+
+  padding-top: 4vh;
+  font-size: 2vw;
+  color: #000;
+}
+.buttom_min_p_mission p {
+  margin-left: 65vw;
+  padding: 21px 0px 4px 0px;
+  font-size: 2.4vh;
+  color: #000;
+  font-family: "Open Sans";
+  line-height: 3vh;
+}
+.img_about {
+  margin-left: 4vw;
+}
+.buttom_main_div_main_dar {
+  width: 100%;
+  height: 600px;
+  background-color: #000;
+  border-radius: 5px;
+  display: flex;
+}
+.frist_link_div_one ul {
+  list-style-type: none;
+}
+.frist_link_div_one {
+  margin-top: 20px;
+}
+
+.frist_link_div_one ul li a {
+  margin-left: 200px;
+
+  color: aliceblue;
+  text-decoration: none;
+  line-height: 20px;
+}
+.frist_link_div_one ul li a:hover {
+  background-color: #ddd;
+  color: #000;
+}
+.first a {
+  margin-bottom: 20px;
+  font-family: "Oswald", sans-serif;
+  line-height: 40px;
+  font-size: 20px;
+}
+.frist_link_div_tow ul li a {
+  margin-left: 200px;
+  color: aliceblue;
+  text-decoration: none;
+  line-height: 10px;
+}
+.frist_link_div_tow ul li a:hover {
+  background-color: #ddd;
+  color: #000;
+}
+.second {
+  font-family: "Oswald", sans-serif;
+  line-height: 40px;
+  font-size: 20px;
+}
+.second_div_manu_one {
+  width: 100%;
+  height: 5vh;
+  background-color: #4c4c4c;
+}
+.second_div_manu_one ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  padding-top: 1vh;
+  padding-right: 2vh;
+  margin-right: 70px;
+}
+
+.second_div_manu_one ul li {
+  float: left;
+  border-right: 1px solid #bbb;
+}
+.second_div_manu_one ul li a {
+  margin-left: 1.7vw;
+  color: aliceblue;
+  text-decoration: none;
+}
+
+.img_flx_fight_div img {
+  height: 290px;
+  width: 90%;
+  float: right;
+  border-radius: 50%;
+}
+.second_div_manu_one ul li a:hover {
+  background-color: #ddd;
+
+  color: #000;
+}

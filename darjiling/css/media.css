@@ -1,0 +1,72 @@
+@media (max-width: 700px) {
+  .top_manu_bar ul {
+    position: fixed;
+    top: 50px;
+    left: -100%;
+    background-color: #055723;
+    height: 100vh;
+    width: 100vw;
+    text-align: center;
+  }
+  .hamburger-icon {
+    display: block;
+  }
+  #click:checked ~ ul {
+    left: 0%;
+  }
+  .top_manu_bar ul li {
+    margin: 30px 0;
+  }
+  .top_manu_bar ul li a {
+    font-size: 20px;
+  }
+}
+@media (max-width: 1440px) {
+  .topice_how_tea {
+    overflow: hidden;
+  }
+
+  #main_img_p_div {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+  }
+}
+@media (min-width: 320px) and (max-width: 768px) {
+  #main_img_p_div img {
+    height: 20vh;
+    width: 30vw;
+    padding-left: 0;
+  }
+  #main_img_p_div div {
+    margin-left: 0;
+  }
+}
+@media (max-width: 425px) {
+  #main_img_p_div {
+    margin-left: 0;
+    margin-right: 0;
+    border: red 1px solid;
+    overflow: hidden;
+  }
+  #main_img_p_div img {
+    float: left;
+    width: 400px;
+    height: 40px;
+
+    border: red 1px solid;
+  }
+
+  #main_img_p_div div {
+    margin-top: 0;
+    margin-left: 0;
+  }
+}
+@media (max-width: 768px) {
+  .The_tea_gardens_div img {
+    display: block;
+    width: 60px;
+    height: 80px;
+  }
+}

@@ -1,0 +1,251 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.top_side {
+  height: 235px;
+  display: block;
+  background-color: #170094;
+}
+.top_side h1 {
+  color: aliceblue;
+}
+.top_side h1 {
+  text-align: center;
+}
+.top_img {
+  float: right;
+  padding: 20px;
+}
+.sidenav {
+  height: 100%;
+  width: 0;
+  position: fixed;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  background-color: #f4fbff;
+  overflow-x: hidden;
+  transition: 0.5s;
+  padding-top: 60px;
+}
+
+.sidenav a {
+  padding: 8px 8px 8px 32px;
+  text-decoration: none;
+  font-size: 25px;
+  color: #818181;
+  display: block;
+  transition: 0.3s;
+}
+
+.sidenav a:hover {
+  color: #f1f1f1;
+}
+
+.sidenav .closebtn {
+  position: absolute;
+  top: 0;
+  right: 25px;
+  font-size: 36px;
+  margin-left: 50px;
+}
+
+.manu {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  height: 50px;
+  background-color: #205ee3;
+}
+.manu ul {
+  float: right;
+  display: flex;
+  padding: 12px;
+}
+.manu ul li {
+  text-align: left;
+  list-style: none;
+  position: relative;
+  transition: all 0.3s ease;
+  color: #e2ffe6;
+}
+.manu ul li a {
+  text-decoration: none;
+  padding: 10px;
+}
+.para {
+  padding-left: 50px;
+}
+
+.para1 {
+  padding-left: 150px;
+}
+
+.p_mul p {
+  padding-left: 50px;
+  padding-bottom: 0%;
+}
+.Ager_Bus h4 {
+  padding-left: 20px;
+}
+.Ager_Bus p {
+  padding-left: 6px;
+}
+.Div_main_in_midle {
+  display: flex;
+  width: 100%;
+  height: 900px;
+}
+
+.Div_frist_in_midle {
+  margin-top: 20px;
+  height: 80px;
+  width: 50%;
+  margin-left: 12px;
+}
+.Div_secend_in_midle {
+  margin-top: 20px;
+  height: 90px;
+  width: 50%;
+  margin-left: 12px;
+}
+.agricultural_mar_div {
+  text-decoration-color: #3299d4;
+  border-radius: 20px;
+  margin-left: 10%;
+  margin-bottom: 30px;
+  width: 35%;
+  background-color: #170094;
+  padding-left: 90px;
+}
+.Markets_img img {
+  width: 25%;
+  height: 300px;
+  float: right;
+  padding-right: 50px;
+}
+.market_p_div p {
+  margin-left: 29px;
+}
+
+.Transpo_div h1 {
+  border-radius: 20px;
+  margin-left: 10%;
+  width: 58%;
+  background-color: #170094;
+  padding-left: 90px;
+}
+.Transpo_main_div {
+  display: flex;
+}
+.Transpo_main_div img {
+  margin-left: 2%;
+  height: 280px;
+  width: 28%;
+}
+.Transpo_div p {
+  margin-left: 40px;
+}
+
+.bottom_div_main {
+  width: 100%;
+  height: 400px;
+  background-color: #241942;
+  border-radius: 5px;
+}
+.bottom_div_main h1 {
+  padding-top: 35px;
+  color: #e3fffa;
+  text-align: center;
+}
+#bottom_main_top_div {
+  display: flex;
+  padding-left: 60px;
+  margin-top: 30px;
+}
+.Bottom_sub_tip_frist {
+  color: #e3fffa;
+  border: #849491 0.07px solid;
+  width: 15%;
+  height: 250px;
+  padding-left: 20px;
+  margin-left: 35px;
+  box-shadow: 5px 10px 8px #4b4578;
+}
+.Bottom_sub_tip_frist li {
+  list-style: none;
+  position: relative;
+}
+.Bottom_sub_tip_frist li a {
+  text-decoration: none;
+}
+
+.Bottom_sub_tip_secend {
+  color: #e3fffa;
+  border: #849491 0.07px solid;
+  width: 15%;
+  height: 250px;
+  padding-left: 20px;
+  margin-left: 30px;
+  box-shadow: 5px 10px 8px #4b4578;
+}
+.Bottom_sub_tip_secend li {
+  list-style: none;
+  position: relative;
+}
+.Bottom_sub_tip_secend li a {
+  text-decoration: none;
+}
+
+.Bottom_sub_tip_thard {
+  color: #e3fffa;
+  border: #849491 0.07px solid;
+  width: 15%;
+  height: 250px;
+  padding-left: 20px;
+  margin-left: 30px;
+  box-shadow: 5px 10px 8px #4b4578;
+}
+.Bottom_sub_tip_thard li {
+  list-style: none;
+  position: relative;
+}
+.Bottom_sub_tip_thard li a {
+  text-decoration: none;
+}
+
+.Bottom_sub_tip_forth {
+  color: #e3fffa;
+  border: #849491 0.07px solid;
+  width: 15%;
+  height: 250px;
+  padding-left: 20px;
+  margin-left: 30px;
+  box-shadow: 5px 10px 8px #4b4578;
+}
+.Bottom_sub_tip_forth li {
+  list-style: none;
+  position: relative;
+}
+.Bottom_sub_tip_forth li a {
+  text-decoration: none;
+}
+
+.Bottom_sub_tip_fifth {
+  color: #e3fffa;
+  border: #849491 0.07px solid;
+  width: 15%;
+  height: 250px;
+  padding-left: 20px;
+  margin-left: 30px;
+  box-shadow: 5px 10px 8px #4b4578;
+}
+.Bottom_sub_tip_fifth li {
+  list-style: none;
+  position: relative;
+}
+.Bottom_sub_tip_fifth li a {
+  text-decoration: none;
+}

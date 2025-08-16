@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body>
+    <div id="top_design_colour"></div>
+    <div class="walcome">
+      <img src="image/OIP.jpg" alt="" />
+      <h2>Welcome to</h2>
+      <h1>Jalpaiguri Agriculture</h1>
+    </div>
+    <div class="nevbar_top">
+      <nav
+        class="navbar navbar-expand-lg.bg-secondary"
+        style="background-color: #d2eb26"
+      >
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#" style="float: right">Home</a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarScroll"
+            aria-controls="navbarScroll"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <h3 style="float: right">more</h3>
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="navbarScroll">
+            <ul
+              class="navbar-nav me-auto my-2 my-lg-0 navbar-nav-scroll"
+              style="--bs-scroll-height: 100px"
+            >
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#"
+                  >About</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Blog</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle"
+                  href="#"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  content
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">Video</a></li>
+                  <li><a class="dropdown-item" href="#">Photos</a></li>
+                  <li><hr class="dropdown-divider" /></li>
+                </ul>
+              </li>
+              <li>
+                <a class="dropdown-item" href="#">Public Utilities</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link disabled" aria-disabled="true">Pincode</a>
+              </li>
+            </ul>
+            <form class="d-flex" role="search">
+              <input
+                class="form-control me-2"
+                type="search"
+                placeholder="Search"
+                aria-label="Search"
+                style="width: 25%"
+              />
+              <button class="btn btn-outline-success" type="submit">
+                Search
+              </button>
+            </form>
+          </div>
+        </div>
+      </nav>
+    </div>
+    <div class="top_img_div">
+      <img class="mySlides" src="image/2022010660.jpg" />
+      <img class="mySlides" src="image/2022010685.jpg" />
+      <img class="mySlides" src="image/Kangchenjunga_from_Jalpaiguri.jpg" />
+      <img class="mySlides" src="image/Jalpaiguri_result.webp" />
+    </div>
+    <div class="top_second_design_colour"></div>
+    <script>
+      var myIndex = 0;
+      carousel();
+
+      function carousel() {
+        var i;
+        var x = document.getElementsByClassName("mySlides");
+        for (i = 0; i < x.length; i++) {
+          x[i].style.display = "none";
+        }
+        myIndex++;
+        if (myIndex > x.length) {
+          myIndex = 1;
+        }
+        x[myIndex - 1].style.display = "block";
+        setTimeout(carousel, 2000);
+      }
+    </script>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+    <div class="containt_text_heder">
+      <h1>Welcome to Jalpaiguri</h1>
+      <div class="text_p_top">
+        <p>
+          The name Jalpaiguri came from the word “Jalpai “ meaning “Olive” which
+          grew in the town and adjacent areas and were even visible in the 1900.
+          The suffix “guri “ means a place. The district is located 26° 16 ’ and
+          27° 0 ’ North latitude and 88 ° 4 ’ and 89 °53 ’ East longitude . It
+          is situated in the northern part of the state of West Bengal and
+          shares international borders with Bhutan and Bangladesh in the
+          northeast and south respectively . The remaining borders are shared
+          with the district of Darjeeling in the west & northwest , Kalimpong
+          district in the north , Coochbehar district in the Southeast and
+          Alipurduar district in the west .The district is primarily comprised
+          of a rural population with a high number of SCs/STs present. A
+          sizeable population also resides in the tea gardens which are spread
+          all over the district. . ‘Tea’, ‘Timber ’ and ‘Tourism ’ form the
+          backbone of the trade industry in this district.
+        </p>
+      </div>
+    </div>
+    <div class="history_p">
+      <h1>History</h1>
+      <p>
+        Jalpaiguri district comprises western Dooars and the major part of the
+        eastern Morang and this area, according to Sailen Debnath, in the
+        ancient time was a part of the kingdom of Kamrup, and since the middle
+        of the seventh century it became a part of Kamarupa. Sailen writes that
+        three of the five ancient capitals of Kamatapur were geographically in
+        the district of Jalpaiguri and the three capitals were at Chilapata,
+        Mainaguri and Panchagarh in sequence. According to him, Hingulavas, the
+        first capital of the next Koch kingdom as well was in Jalpaiguri
+        district. The District of Jalpaiguri is placed as one of the oldest and
+        renowned districts in the Union of India . The simplicity , natural
+        beauty of this district touches the hearts and minds of all who have
+        been here . The District Administration of Jalpaiguri strives to
+        preserve the cultural diversity and harmony of this district and also
+        facilitate the development of this district . The main aim is to create
+        a district which is self sufficient , progressive and a leading example
+        for modern India . The district website of Jalpaiguri has been remodeled
+        keeping this target in mind . It has been designed to assist all
+        citizens of this district ,to ensure transparency and to facilitate
+        early service delivery to our dear citizens. I hope that this effort
+        will prove useful and become a model of good governance in the days to
+        come.
+      </p>
+    </div>
+    <div class="multipal_agriculture_container">
+      <div class="tae_image">
+        <img src="image/tea1.jpg" alt="" />
+      </div>
+      <div class="more_agriculture">
+        <h3>Major Agricultural Activities in Jalpaiguri</h3>
+        <p class="tea_agriculture">
+          <span style="color: #055723; text-decoration: underline"
+            >1.Tea Cultivation: <br /><br
+          /></span>
+          <span style="padding-left: 3vw">
+            Tea is one of the most important agricultural products in the
+            region. Jalpaiguri is a part of the Darjeeling tea belt, although
+            the district is more specifically known for its tea estates in the
+            Dooars region (the foothills of the Eastern Himalayas).
+          </span>
+        </p>
+        <p class="juth_agriculture">
+          <span style="color: #055723; text-decoration: underline"
+            >2.Juth Cultivation:<br /><br
+          /></span>
+          <span style="padding-left: 3vw">
+            Jute should be harvested at the start of fruit setting; for Tita
+            Jute and Mitha Jute it is 90-120DAS & 120-140DAS respectively. 2-3
+            Sesbania plant should be mixed with every jute bundle for better
+            retting. For every unit of jute, 20 unit of water is required. To
+            get good quality of fiber 3-4 kg CRIJAF SONA bio-fertilizer can be
+            applied for one bigha of jute.
+          </span>
+        </p>
+        <p class="Cattle_agriculture">
+          <span style="color: #055723; text-decoration: underline"
+            >3.Cattle & Poultry: <br /><br
+          /></span>
+          <span style="padding-left: 3vw"
+            >Do not allow animals to get wet during rainy season. Never let a
+            cow or goat graze in a place where there is standing water. It
+            should be noted that cows or goats should not take paddy in any way
+            at this time. If it takes a lot of paddy and the stomach starts to
+            swell, then feed a spoonful of mustard oil. It will stop the
+            production of gas in the stomach. In addition, blotocil or blotonil
+            should be given in certain doses. If necessary, take the advice of a
+            nearby veterinarian. Never allow chickens or ducks to eat wet or
+            damp feed during this rainy season. It is very important to provide
+            particular amount of dewormers for both round worm and tape worm to
+            any cattle, goats or poultry at this time.</span
+          >
+        </p>
+      </div>
+    </div>
+    <div class="medil_map_content_container">
+      <div class="Jalpaiguri_map">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d57113.869630021356!2d88.64052670954887!3d26.532444429937705!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39e4795a4544dc7b%3A0xfd44f1fea54c9c40!2sJalpaiguri%2C%20West%20Bengal!5e0!3m2!1sen!2sin!4v1731231958258!5m2!1sen!2sin"
+          width="420"
+          height="380"
+          style="border: 0"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+        <div class="content_div">
+          <h4>1. Geographical and Climatic Conditions</h4>
+          <p>
+            <span style="color: #000000; font-size: 1.3vw">Climate: </span
+            >Jalpaiguri has a tropical monsoon climate with a substantial amount
+            of rainfall during the monsoon season (from June to September). The
+            region experiences mild winters and warm summers, which are
+            conducive for the cultivation of a variety of crops.
+          </p>
+          <p>
+            <span style="color: #000000; font-size: 1.3vw">Soil:</span> The
+            soils in the district are alluvial in nature, and they support the
+            cultivation of both food crops and cash crops. The soil is rich in
+            nutrients, making it ideal for agricultural activities.
+          </p>
+          <h4>2. Major Crops Cultivated</h4>
+          <p>
+            <span style="color: #000000; font-size: 1.3vw">Rice:</span> Rice is
+            the staple food of the region and is grown in large quantities.
+            Paddy cultivation is spread across the district, especially in the
+            lowland areas.
+          </p>
+          <p>
+            <span style="color: #000000; font-size: 1.3vw">Tea:</span>
+            Jalpaiguri is part of the famous Darjeeling tea belt, and the
+            district has a number of tea estates. The tea produced here is
+            highly regarded, with a distinctive flavor and aroma. Tea is a major
+            cash crop and contributes significantly to the local economy.
+          </p>
+          <p>
+            <span style="color: #000000; font-size: 1.3vw">Maize (corn):</span>
+            Maize is another important crop grown in the district, especially in
+            the highland regions.
+          </p>
+          <p>
+            <span style="color: #000000; font-size: 1.3vw"> Vegetables:</span>
+            Various vegetables like potatoes, tomatoes, cabbage, and cauliflower
+            are cultivated in Jalpaiguri, thanks to the favorable climatic
+            conditions.
+          </p>
+          <p>
+            <span style="color: #000000; font-size: 1.3vw">Fruits:</span> The
+            region is also known for the cultivation of fruits such as oranges,
+            pineapples, bananas, and guavas.
+          </p>
+          <p>
+            <span style="color: #000000; font-size: 1.3vw">Spices:</span>
+            Spices like ginger, turmeric, and cardamom are grown in some parts
+            of the district, particularly in the hilly areas.
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="footer_container">
+      <div class="top_row">
+        <div class="frist_design">
+          <i
+            class="fa-solid fa-phone"
+            style="
+              font-size: 25px;
+
+              background-color: #1b2052;
+              color: aliceblue;
+            "
+          ></i>
+          <div class="h1_p_tag">
+            <h1>Call us</h1>
+            <p>Support 9143674159</p>
+          </div>
+        </div>
+      </div>
+      <div class="top_row">
+        <div class="frist_design">
+          <i
+            class="fa-regular fa-envelope"
+            style="
+              font-size: 30px;
+
+              background-color: #1b2052;
+              color: aliceblue;
+            "
+          ></i>
+          <div class="h1_mail_tag">
+            <h1>mail us</h1>
+            <p>mrinmoybharasa@gmail.com</p>
+          </div>
+        </div>
+      </div>
+      <div class="top_row">
+        <div class="frist_design">
+          <i
+            class="fa-solid fa-share"
+            style="
+              font-size: 30px;
+
+              background-color: #1b2052;
+              color: aliceblue;
+            "
+          ></i>
+          <div class="h1_share_tag">
+            <h1>Fllow us</h1>
+            <i
+              class="fa-brands fa-facebook"
+              style="font-size: 1.6vw; color: #3b5999"
+            ></i>
+            <i
+              class="fa-brands fa-x-twitter"
+              style="font-size: 1.6vw; color: #55acee"
+            ></i>
+            <i
+              class="fa-brands fa-square-instagram"
+              style="font-size: 1.6vw; color: #000000"
+            ></i>
+            <i
+              class="fa-brands fa-linkedin"
+              style="font-size: 1.6vw; color: #0077b5"
+            ></i>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer_secand"></div>
+    <div class="footer_container_second">
+      <div class="container_row">
+        <h3>About Us</h3>
+        <div class="about_p">
+          <p>
+            Earnest team committed to delivering the best in industry. We’re
+            more than happy to deliver you the best! Reach out to partner with
+            us.
+          </p>
+        </div>
+      </div>
+      <div class="container_row">
+        <div class="secons_product_row">
+          <h3>Product &amp; Services</h3>
+          <ul>
+            <li><a href="#">Web Development</a></li>
+            <li><a href="#">Web Design</a></li>
+            <li><a href="#">Android App Development</a></li>
+            <li><a href="#">Digital Marketing</a></li>
+            <li><a href="#">School Management Software</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="container_row">
+        <div class="thard_links_row">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="#">Portfolio</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="container_row">
+        <div class="four_contacts_row">
+          <h3>Contacts</h3>
+          <ul>
+            <li><span>Address :</span>Global Group Of Institutions<br /></li>
+            <li>
+              <span>Email:mrinmoybharasa@gmail.com</span>
+            </li>
+            <li><span>Sales:</span> +91 9143674159</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer_thard_container">
+      <h4>Group Of Agriculture team</h4>
+    </div>
+  </body>
+</html>
